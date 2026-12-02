@@ -96,7 +96,7 @@ Overlay, carnets privés, personnages, notes d'événements et OCR à la demande
 
 Liro répond notamment à un besoin peu couvert par les outils de lecture : rendre accessible le texte non sélectionnable d'une image ou d'une page numérisée. L'OCR local, les aides visuelles, la synthèse vocale et les réglages de lecture permettent d'adapter l'expérience à ses préférences. Le projet est en validation auprès de premiers testeurs.
 
-[Découvrir Liro et son installation](https://github.com/Virlez/liro)
+[Installer Liro sur le Chrome Web Store](https://chromewebstore.google.com/detail/mjgilopphaeckncbichijinmhkpfjonc) · [Dépôt et documentation](https://github.com/Virlez/liro)
 
 <details>
 <summary>À propos de la qualité technique</summary>
