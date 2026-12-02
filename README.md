@@ -12,9 +12,9 @@ Je m'intéresse aussi à la qualité des produits intégrant de l'IA : tests fon
 
 Application de révision créée en quelques jours pour préparer ma certification ISTQB CT-AI v2.0. D'abord disponible sur Android, elle a ensuite été portée sur le Web à la demande d'autres stagiaires qui ne disposaient pas d'un appareil Android. Les deux versions proposent **270 questions couvrant les 43 objectifs d'apprentissage examinables**.
 
-- **La qualité comme levier de changement :** malgré le délai court, j'ai mis en place des tests à plusieurs niveaux dès le développement et évalué leur capacité à détecter des défauts par mutation testing. Cette confiance dans la suite de tests m'a permis d'engager la migration vers Kotlin et Jetpack Compose sereinement, sans régression constatée.
+- **Migration Android maîtrisée :** malgré le délai court, j'ai intégré des tests dès le développement, puis renforcé la suite de tests à plusieurs niveaux avant la migration vers Kotlin et Jetpack Compose. Le mutation testing m'a permis d'évaluer leur capacité à détecter des défauts et de sécuriser la migration, sans régression constatée.
 - **Android :** tests unitaires Kotlin, intégration SQLite et tests instrumentés sur les parcours de révision. Vérification des migrations depuis les schémas de base 1 à 6, de la conservation des sessions, de la progression et de l'historique.
-- **Portage Web :** adaptation des scénarios Android à Playwright (Chromium, bureau et mobile), tests de persistance, de reprise de session, d'expiration des examens et de fonctionnement hors connexion.
+- **Portage Web :** la confiance acquise dans le patrimoine de tests Android m'a permis d'aborder sereinement le changement de plateforme. Les scénarios ont été adaptés à Playwright (Chromium, bureau et mobile), notamment pour la persistance, la reprise de session, l'expiration des examens et le fonctionnement hors connexion.
 - **Mutation testing ciblé :** 12 mutations sur Android et 10 sur le Web pour vérifier la capacité des tests à détecter des défauts sur les règles critiques.
 - **Accessibilité et livraison Web :** contrôles automatisés avec axe et Playwright dans les deux thèmes, vérification du responsive et du texte à 200 %, publication GitHub Pages conditionnée par la réussite des vérifications. Ces contrôles ne constituent pas un audit RGAA complet.
 
