@@ -6,7 +6,21 @@ Au quotidien, j'interviens comme **référent et coach QA auprès de plusieurs �
 
 Je m'intéresse aussi à la qualité des produits intégrant de l'IA : tests fonctionnels (OCR, matching de CV, chatbots, reformulation), résistance aux *prompt injections* et workflows d'agents pour assister les activités QA.
 
-## 🔍 Trois projets, trois angles de Quality Engineering
+## 🔍 Quatre projets, quatre angles de Quality Engineering
+
+### 📚 Réviz ISTQB CT-AI — livraison rapide, migration et non-régression
+
+Application de révision créée en quelques jours pour préparer ma certification ISTQB CT-AI v2.0. D'abord disponible sur Android, elle a ensuite été portée sur le Web à la demande d'autres stagiaires qui ne disposaient pas d'un appareil Android. Les deux versions proposent **270 questions couvrant les 43 objectifs d'apprentissage examinables**.
+
+- **Qualité dès la première version :** les tests ont accompagné le développement malgré le délai court, puis ont été renforcés pour sécuriser la migration vers Kotlin et Jetpack Compose, sans régression constatée.
+- **Android :** tests unitaires Kotlin, intégration SQLite et tests instrumentés sur les parcours de révision. Vérification des migrations depuis les schémas de base 1 à 6, de la conservation des sessions, de la progression et de l'historique.
+- **Portage Web :** adaptation des scénarios Android à Playwright (Chromium, bureau et mobile), tests de persistance, de reprise de session, d'expiration des examens et de fonctionnement hors connexion.
+- **Mutation testing ciblé :** 12 mutations sur Android et 10 sur le Web pour vérifier la capacité des tests à détecter des défauts sur les règles critiques.
+- **Accessibilité et livraison Web :** contrôles automatisés avec axe et Playwright dans les deux thèmes, vérification du responsive et du texte à 200 %, publication GitHub Pages conditionnée par la réussite des vérifications. Ces contrôles ne constituent pas un audit RGAA complet.
+
+📱 [Dépôt Android](https://github.com/Virlez/Reviz-ISTQB-IA) · [Stratégie de vérification Android](https://github.com/Virlez/Reviz-ISTQB-IA/blob/main/tests/README.md) · [APK](https://github.com/Virlez/Reviz-ISTQB-IA/releases)  
+🌐 [Dépôt Web et stratégie de test](https://github.com/Virlez/Reviz-ISTQB-IA-web)
+
 
 ### 🛡️ [Compagnon D&D 5.5 FR](https://github.com/Virlez/compagnon-dd55-fr) — qualité d'un produit distribué
 
