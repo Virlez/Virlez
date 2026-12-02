@@ -1,3 +1,5 @@
+🇫🇷 **Français** · 🇬🇧 [English](https://github.com/Virlez/Virlez/blob/main/README.en.md)
+
 # Bienvenue sur mon GitHub !
 
 **Quality Engineering · Logiciels libres et projets communautaires · Développement agentique**
