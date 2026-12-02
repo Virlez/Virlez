@@ -12,7 +12,7 @@ Je m'intéresse aussi à la qualité des produits intégrant de l'IA : tests fon
 
 Application de révision créée en quelques jours pour préparer ma certification ISTQB CT-AI v2.0. D'abord disponible sur Android, elle a ensuite été portée sur le Web à la demande d'autres stagiaires qui ne disposaient pas d'un appareil Android. Les deux versions proposent **270 questions couvrant les 43 objectifs d'apprentissage examinables**.
 
-- **Qualité dès la première version :** les tests ont accompagné le développement malgré le délai court, puis ont été renforcés pour sécuriser la migration vers Kotlin et Jetpack Compose, sans régression constatée.
+- **La qualité comme levier de changement :** malgré le délai court, j'ai mis en place des tests à plusieurs niveaux dès le développement et évalué leur capacité à détecter des défauts par mutation testing. Cette confiance dans la suite de tests m'a permis d'engager la migration vers Kotlin et Jetpack Compose sereinement, sans régression constatée.
 - **Android :** tests unitaires Kotlin, intégration SQLite et tests instrumentés sur les parcours de révision. Vérification des migrations depuis les schémas de base 1 à 6, de la conservation des sessions, de la progression et de l'historique.
 - **Portage Web :** adaptation des scénarios Android à Playwright (Chromium, bureau et mobile), tests de persistance, de reprise de session, d'expiration des examens et de fonctionnement hors connexion.
 - **Mutation testing ciblé :** 12 mutations sur Android et 10 sur le Web pour vérifier la capacité des tests à détecter des défauts sur les règles critiques.
