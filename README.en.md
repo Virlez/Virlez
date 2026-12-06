@@ -75,7 +75,9 @@ I built Réviz in a few days during my training course to prepare for the ISTQB 
 
 **A self-hosted bridge between Discord and personal ChatGPT Dots.**
 
-Built to make it possible to submit requests to a personal assistant from Discord, the bridge uses a private GitHub task queue and lets requesters retrieve approved responses. It supports multiple Discord servers and offers optional notifications, wake signals and two independent MCP servers. This is an unofficial community project.
+Dot to Discord is the public, reusable version of a system I designed for my Fallout Gate community project. I wanted to share this experiment in the spirit of open source, so others could learn from it, adapt it to their needs and explore how agentic assistants can support their own communities.
+
+The bridge uses a private GitHub task queue to submit requests from Discord and retrieve approved responses. It supports multiple Discord servers and offers optional notifications, wake signals and two independent MCP servers. This is an unofficial community project.
 
 [Setup guide](https://github.com/Virlez/dot-to-discord/blob/main/docs/quickstart.md) · [Repository](https://github.com/Virlez/dot-to-discord)
 
