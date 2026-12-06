@@ -71,6 +71,28 @@ Créée en quelques jours pendant ma formation pour préparer la certification I
 
 </details>
 
+### 🔗 [Dot to Discord](https://github.com/Virlez/dot-to-discord)
+
+**Passerelle auto-hébergée entre Discord et les assistants personnels ChatGPT Dots.**
+
+Née du besoin de transmettre des demandes depuis Discord à un assistant personnel, elle utilise une file de tâches GitHub privée et permet de consulter les réponses validées. Elle prend en charge plusieurs serveurs Discord et propose, en option, des notifications, des signaux de réveil et deux serveurs MCP indépendants. C'est un projet communautaire, non officiel.
+
+[Guide d'installation](https://github.com/Virlez/dot-to-discord/blob/main/docs/quickstart.md) · [Dépôt](https://github.com/Virlez/dot-to-discord)
+
+<details>
+<summary>À propos de la qualité technique</summary>
+
+- Python, SQLite, API GitHub et Discord, Docker Compose et MCP (stdio).
+- Séparation de la lecture des tâches et de la publication Discord dans deux serveurs MCP aux permissions et destinations restreintes.
+- Webhooks signés HMAC, vérification des identités et des autorisations, isolation des routes par serveur et canal, et traitement des demandes comme des entrées non fiables.
+- Outbox persistante et réconciliation avec GitHub après interruption ; gestion des écritures ambiguës sans réémission automatique susceptible de créer des doublons.
+- Tests avec mocks des API, tests de concurrence, de récupération et de redémarrage de processus, ainsi que contrôles des restrictions d'accès MCP.
+- Le réveil automatique dépend des événements pris en charge par le Dot ; la file manuelle reste utilisable. Les tests simulés ne remplacent pas la validation des intégrations et de l'hébergement réels.
+
+[Résilience et récupération](https://github.com/Virlez/dot-to-discord/blob/main/docs/wake.md) · [MCP de lecture](https://github.com/Virlez/dot-to-discord/blob/main/docs/mcp-tasks.md) · [MCP de publication](https://github.com/Virlez/dot-to-discord/blob/main/docs/mcp-discord.md) · [Tests](https://github.com/Virlez/dot-to-discord/tree/main/tests)
+
+</details>
+
 ### 🌌 [Nexus RP](https://github.com/Virlez/swtor-rp-companion)
 
 **Compagnon de jeu de rôle pour Star Wars: The Old Republic — alpha Windows.**
