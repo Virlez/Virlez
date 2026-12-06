@@ -71,6 +71,28 @@ I built Réviz in a few days during my training course to prepare for the ISTQB 
 
 </details>
 
+### 🔗 [Dot to Discord](https://github.com/Virlez/dot-to-discord)
+
+**A self-hosted bridge between Discord and personal ChatGPT Dots.**
+
+Built to make it possible to submit requests to a personal assistant from Discord, the bridge uses a private GitHub task queue and lets requesters retrieve approved responses. It supports multiple Discord servers and offers optional notifications, wake signals and two independent MCP servers. This is an unofficial community project.
+
+[Setup guide](https://github.com/Virlez/dot-to-discord/blob/main/docs/quickstart.md) · [Repository](https://github.com/Virlez/dot-to-discord)
+
+<details>
+<summary>A closer look at software quality</summary>
+
+- Python, SQLite, GitHub and Discord APIs, Docker Compose and MCP (stdio).
+- Separate MCP servers for reading tasks and publishing to Discord, with restricted permissions and destinations.
+- HMAC-signed webhooks, identity and permission checks, server/channel routing isolation, and requests treated as untrusted input.
+- Persistent outbox and reconciliation with GitHub after interruptions; ambiguous writes are not automatically retried when doing so could create duplicates.
+- Mocked API tests, concurrency, recovery and process-restart tests, as well as MCP access restriction checks.
+- Automatic wake-up depends on the events supported by the Dot; the manual queue remains usable. Simulated tests do not replace live integration and hosting validation.
+
+[Resilience and recovery](https://github.com/Virlez/dot-to-discord/blob/main/docs/wake.md) · [Task reader MCP](https://github.com/Virlez/dot-to-discord/blob/main/docs/mcp-tasks.md) · [Publishing MCP](https://github.com/Virlez/dot-to-discord/blob/main/docs/mcp-discord.md) · [Tests](https://github.com/Virlez/dot-to-discord/tree/main/tests)
+
+</details>
+
 ### 🌌 [Nexus RP](https://github.com/Virlez/swtor-rp-companion)
 
 **A roleplaying companion for Star Wars: The Old Republic — Windows alpha.**
