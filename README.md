@@ -75,7 +75,9 @@ Créée en quelques jours pendant ma formation pour préparer la certification I
 
 **Passerelle auto-hébergée entre Discord et les assistants personnels ChatGPT Dots.**
 
-Née du besoin de transmettre des demandes depuis Discord à un assistant personnel, elle utilise une file de tâches GitHub privée et permet de consulter les réponses validées. Elle prend en charge plusieurs serveurs Discord et propose, en option, des notifications, des signaux de réveil et deux serveurs MCP indépendants. C'est un projet communautaire, non officiel.
+Dot to Discord est la version publique et réutilisable d'un système que j'ai conçu pour mon projet communautaire Fallout Gate. J'ai souhaité partager cette expérimentation dans un esprit open source, afin que d'autres puissent s'en inspirer, l'adapter à leurs besoins et explorer les usages des assistants agentiques dans leurs propres communautés.
+
+La passerelle utilise une file de tâches GitHub privée pour transmettre les demandes depuis Discord et consulter les réponses validées. Elle prend en charge plusieurs serveurs Discord et propose, en option, des notifications, des signaux de réveil et deux serveurs MCP indépendants. C'est un projet communautaire, non officiel.
 
 [Guide d'installation](https://github.com/Virlez/dot-to-discord/blob/main/docs/quickstart.md) · [Dépôt](https://github.com/Virlez/dot-to-discord)
 
